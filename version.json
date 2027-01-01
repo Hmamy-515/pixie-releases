@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "url": "https://github.com/Hmamy-515/pixie-releases/releases/download/v1.7/Pixie_Setup_v17.exe",
-  "sha256": "7e6a30e224028048fe5f9519f5d570040be0bb89d018ec8bf5b5fcf5bb0ab36b",
-  "notes": "تحديث بيكسي 1.7: إصلاح اللصق في شاشة الترحيب، وإصلاح النداء وقفل التطبيقات، والتحديث التلقائي"
+  "version": "1.8",
+  "url": "https://github.com/Hmamy-515/pixie-releases/releases/download/v1.8/Pixie_Setup_v18.exe",
+  "sha256": "2ed7edb7276a08611024831f0ca3ef0eb450e343f0dbbe9a45e058b04c07797d",
+  "notes": "تحديث بيكسي 1.8: شريط تمرير في صفحات الإعدادات وتمرير أنعم بالتاتش باد"
 }
