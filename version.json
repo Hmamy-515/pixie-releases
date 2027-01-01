@@ -1,6 +1,6 @@
 {
-  "version": "1.9",
-  "url": "https://github.com/Hmamy-515/pixie-releases/releases/download/v1.9/Pixie_Setup_v19.exe",
-  "sha256": "33f50230d9d334b9c552c61df352c5a538bd1809a839178dc2670e293937d798",
-  "notes": "إصلاح التحديث التلقائي وتحسينات عامة"
+  "version": "2.0",
+  "url": "https://github.com/Hmamy-515/pixie-releases/releases/download/v2.0/Pixie_Setup_v20.exe",
+  "sha256": "b702a352fef6728a35f98308c7bac6fd6c0e8cb5193447e3b5c23acbe9eaa8bd",
+  "notes": "نافذة تقدّم التحديث، إصلاح تداخل النصوص، وتنزيل مكتبات الإيماءات بزر"
 }
