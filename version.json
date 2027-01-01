@@ -1,6 +1,6 @@
 {
-  "version": "1.8",
-  "url": "https://github.com/Hmamy-515/pixie-releases/releases/download/v1.8/Pixie_Setup_v18.exe",
-  "sha256": "2ed7edb7276a08611024831f0ca3ef0eb450e343f0dbbe9a45e058b04c07797d",
-  "notes": "تحديث بيكسي 1.8: شريط تمرير في صفحات الإعدادات وتمرير أنعم بالتاتش باد"
+  "version": "1.9",
+  "url": "https://github.com/Hmamy-515/pixie-releases/releases/download/v1.9/Pixie_Setup_v19.exe",
+  "sha256": "33f50230d9d334b9c552c61df352c5a538bd1809a839178dc2670e293937d798",
+  "notes": "إصلاح التحديث التلقائي وتحسينات عامة"
 }
